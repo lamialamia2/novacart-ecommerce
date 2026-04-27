@@ -1,0 +1,174 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Aurora Wireless Headphones",
+      "category": "Electronics",
+      "price": 129,
+      "oldPrice": 169,
+      "rating": 4.8,
+      "stock": 42,
+      "badge": "Best Seller",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=80",
+      "description": "Premium wireless headphones with active noise cancellation, 40-hour battery life, and studio-grade sound."
+    },
+    {
+      "id": 2,
+      "name": "Velocity Smart Watch Pro",
+      "category": "Electronics",
+      "price": 249,
+      "oldPrice": 299,
+      "rating": 4.7,
+      "stock": 24,
+      "badge": "New",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80",
+      "description": "Advanced fitness tracking, AMOLED display, GPS, heart monitoring, and water resistance."
+    },
+    {
+      "id": 3,
+      "name": "Executive Leather Backpack",
+      "category": "Fashion",
+      "price": 89,
+      "oldPrice": 120,
+      "rating": 4.6,
+      "stock": 63,
+      "badge": "Sale",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "description": "Minimal professional backpack with laptop compartment, water resistant finish, and premium stitching."
+    },
+    {
+      "id": 4,
+      "name": "Nordic Table Lamp",
+      "category": "Home",
+      "price": 58,
+      "oldPrice": 75,
+      "rating": 4.5,
+      "stock": 31,
+      "badge": "Popular",
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80",
+      "description": "Modern warm-light table lamp for bedroom, workspace, and living room decoration."
+    },
+    {
+      "id": 5,
+      "name": "Hydra Glow Skincare Set",
+      "category": "Beauty",
+      "price": 74,
+      "oldPrice": 95,
+      "rating": 4.9,
+      "stock": 18,
+      "badge": "Limited",
+      "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=900&q=80",
+      "description": "Daily skincare kit with cleanser, toner, serum, and moisturizer for glowing skin."
+    },
+    {
+      "id": 6,
+      "name": "FlexRun Training Shoes",
+      "category": "Sports",
+      "price": 115,
+      "oldPrice": 149,
+      "rating": 4.7,
+      "stock": 55,
+      "badge": "Trending",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "description": "Lightweight running shoes with breathable mesh and responsive cushioning."
+    },
+    {
+      "id": 7,
+      "name": "Minimal Cotton Overshirt",
+      "category": "Fashion",
+      "price": 49,
+      "oldPrice": 65,
+      "rating": 4.4,
+      "stock": 72,
+      "badge": "New",
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80",
+      "description": "Relaxed fit cotton overshirt designed for casual and smart-casual looks."
+    },
+    {
+      "id": 8,
+      "name": "Ceramic Dinnerware Set",
+      "category": "Home",
+      "price": 99,
+      "oldPrice": 135,
+      "rating": 4.6,
+      "stock": 28,
+      "badge": "Premium",
+      "image": "https://images.unsplash.com/photo-1525973779373-015bdf68cb9b?auto=format&fit=crop&w=900&q=80",
+      "description": "Elegant 16-piece ceramic dinnerware set for family dining and special occasions."
+    },
+    {
+      "id": 9,
+      "name": "Pulse Portable Speaker",
+      "category": "Electronics",
+      "price": 79,
+      "oldPrice": 109,
+      "rating": 4.5,
+      "stock": 45,
+      "badge": "Hot",
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=900&q=80",
+      "description": "Compact Bluetooth speaker with rich bass, waterproof shell, and 18-hour playback."
+    },
+    {
+      "id": 10,
+      "name": "Yoga Comfort Mat",
+      "category": "Sports",
+      "price": 39,
+      "oldPrice": 55,
+      "rating": 4.3,
+      "stock": 80,
+      "badge": "Value",
+      "image": "https://images.unsplash.com/photo-1592432678016-e910b452f9a2?auto=format&fit=crop&w=900&q=80",
+      "description": "Non-slip yoga mat with soft cushioning, travel strap, and sweat-resistant surface."
+    },
+    {
+      "id": 11,
+      "name": "Luxury Fragrance Mist",
+      "category": "Beauty",
+      "price": 64,
+      "oldPrice": 82,
+      "rating": 4.8,
+      "stock": 34,
+      "badge": "Top Rated",
+      "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=80",
+      "description": "Long-lasting fragrance mist with fresh floral notes and premium packaging."
+    },
+    {
+      "id": 12,
+      "name": "Smart Desk Organizer",
+      "category": "Home",
+      "price": 45,
+      "oldPrice": 59,
+      "rating": 4.2,
+      "stock": 67,
+      "badge": "Office",
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80",
+      "description": "Compact organizer for stationery, gadgets, notes, and daily workspace essentials."
+    }
+  ],
+  "orders": [
+    {
+      "id": "NC-2048",
+      "customer": "Amin Rahman",
+      "date": "2026-04-20",
+      "total": 328,
+      "status": "Shipped",
+      "items": 3
+    },
+    {
+      "id": "NC-2049",
+      "customer": "Sara Akter",
+      "date": "2026-04-21",
+      "total": 115,
+      "status": "Processing",
+      "items": 1
+    },
+    {
+      "id": "NC-2050",
+      "customer": "Mohiuddin Karim",
+      "date": "2026-04-22",
+      "total": 521,
+      "status": "Delivered",
+      "items": 5
+    }
+  ]
+}
